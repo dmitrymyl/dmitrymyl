@@ -8,8 +8,6 @@ Areas I work in:
 - 🧮 Statistics for genomics data
 - 🔁 Reproducible analysis and data management
  
-Next, I'd like to learn more machine learning for biology.
- 
 Outside work:
 - 🐈 Pallas's cats, the ~~grumpiest~~ cutest cats in the world
 - ☕ Specialty coffee brewing, my most carefully controlled pipeline
