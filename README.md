@@ -1,6 +1,6 @@
 # Hi there, I'm Dmitry 👋
  
-In the Gerlich lab and Goloborodko lab, I study how chromosomes fold in the nucleus by analysing genomics data and building statistical methods and pipelines for it.
+In the Gerlich lab and the Goloborodko lab, I study how chromosomes fold in the nucleus by analysing genomics data and building statistical methods and pipelines for it.
  
 Areas I work in:
 - 🧫 3D genome organisation
